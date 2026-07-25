@@ -17,6 +17,11 @@ export const siteConfig = {
   },
 } as const
 
+export const knownUrls = {
+  github: 'https://github.com/soheil78ai',
+  instagram: 'https://instagram.com/soheil.aisystems',
+} as const
+
 // Replace TODO_* values with valid https:// URLs. Unconfigured links are hidden safely.
 const optionalUrls = {
   linkedin: 'TODO_LINKEDIN_URL',
@@ -39,13 +44,13 @@ export const socialLinks: SiteLink[] = [
   {
     id: 'github',
     label: { fa: 'گیت‌هاب', en: 'GitHub' },
-    url: 'https://github.com/soheil78ai',
+    url: knownUrls.github,
     icon: 'github',
   },
   {
     id: 'instagram',
     label: { fa: 'اینستاگرام', en: 'Instagram' },
-    url: 'https://instagram.com/soheil.aisystems',
+    url: knownUrls.instagram,
     icon: 'instagram',
   },
   {
