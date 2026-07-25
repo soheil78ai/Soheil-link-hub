@@ -39,6 +39,18 @@ const content = {
         { title: 'زیرساخت دیجیتال هوشمند', outcome: 'اتصال ابزارها و ساخت بستری پایدار برای رشد مقیاس‌پذیر.' },
       ],
     },
+    systemFlow: {
+      label: 'معماری یک سیستم هوشمند',
+      title: 'راهکار خوب، مجموعه‌ای از ابزارها نیست؛ یک جریان هوشمند است.',
+      description: 'داده‌ها، تصمیم‌ها و عملیات باید در یک معماری منسجم به هم برسند؛ از لحظه ورود یک سرنخ تا اقدامی که به رشد منتهی می‌شود.',
+      core: 'از داده تا اقدام',
+      steps: [
+        { title: 'ورودی‌های کسب‌وکار', description: 'سرنخ‌ها، پیام‌ها، داده‌ها و عملیات روزمره در یک مسیر مشخص جمع می‌شوند.' },
+        { title: 'لایه هوشمندی', description: 'داده‌ها تحلیل، دسته‌بندی و به تصمیم‌های قابل‌اقدام تبدیل می‌شوند.' },
+        { title: 'جریان اتوماسیون', description: 'ابزارها، ربات‌ها و CRM بدون اصطکاک در یک فرایند هماهنگ کار می‌کنند.' },
+        { title: 'رشد قابل‌اندازه‌گیری', description: 'تیم سریع‌تر عمل می‌کند و تجربه مشتری منظم‌تر و مقیاس‌پذیرتر می‌شود.' },
+      ],
+    },
     pain: {
       label: 'از اصطکاک تا جریان',
       title: 'کسب‌وکار شما کجا زمان و پول از دست می‌دهد؟',
@@ -111,6 +123,18 @@ const content = {
         { title: 'Custom Business Systems', outcome: 'Build software shaped around your exact operating model and workflow.' },
         { title: 'Data, Scraping & Workflow Automation', outcome: 'Transform scattered data into structured, actionable information.' },
         { title: 'Intelligent Digital Infrastructure', outcome: 'Connect business tools and establish a durable foundation for growth.' },
+      ],
+    },
+    systemFlow: {
+      label: 'Intelligent system architecture',
+      title: 'A strong solution is not a collection of tools. It is an intelligent flow.',
+      description: 'Data, decisions, and operations should meet in one coherent architecture—from the moment a lead arrives to the action that drives growth.',
+      core: 'From data to action',
+      steps: [
+        { title: 'Business inputs', description: 'Leads, messages, data, and daily operations enter one intentional flow.' },
+        { title: 'Intelligence layer', description: 'Information is analyzed, organized, and translated into actionable decisions.' },
+        { title: 'Automation flow', description: 'Tools, bots, and CRM systems work together without operational friction.' },
+        { title: 'Measurable growth', description: 'Teams move faster while customer journeys become consistent and scalable.' },
       ],
     },
     pain: {

@@ -10,6 +10,7 @@ import { PainValue } from './sections/PainValue'
 import { QuickAccess } from './sections/QuickAccess'
 import { SelectedWork } from './sections/SelectedWork'
 import { Services } from './sections/Services'
+import { SystemFlow } from './sections/SystemFlow'
 
 function App() {
   const { locale, setLocale } = useLocale()
@@ -29,6 +30,7 @@ function App() {
         <Introduction content={content} />
         <QuickAccess locale={locale} content={content} />
         <Services locale={locale} content={content} />
+        <SystemFlow content={content} />
         <PainValue content={content} />
         <SelectedWork locale={locale} content={content} />
         <Contact locale={locale} content={content} />

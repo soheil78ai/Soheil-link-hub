@@ -1,8 +1,11 @@
+import { lazy, Suspense } from 'react'
 import { ArrowDownLeft, ArrowDownRight, ArrowUpLeft, ArrowUpRight } from 'lucide-react'
 import { motion, useReducedMotion } from 'framer-motion'
 import { siteConfig } from '../config/site'
 import type { Content } from '../i18n/content'
 import type { Locale } from '../types/site'
+
+const SpatialBackdrop = lazy(() => import('../components/SpatialBackdrop'))
 
 export function Hero({ locale, content }: { locale: Locale; content: Content }) {
   const reduceMotion = useReducedMotion()
@@ -11,6 +14,9 @@ export function Hero({ locale, content }: { locale: Locale; content: Content }) 
 
   return (
     <section className="hero shell" aria-labelledby="hero-title">
+      <Suspense fallback={<div className="spatial-backdrop spatial-backdrop--fallback" aria-hidden="true" />}>
+        <SpatialBackdrop />
+      </Suspense>
       <div className="hero-copy">
         <p className="eyebrow">{content.hero.eyebrow}</p>
         <h1 id="hero-title">{content.hero.title}</h1>
@@ -53,7 +59,7 @@ export function Hero({ locale, content }: { locale: Locale; content: Content }) 
         <div className="visual-orbit visual-orbit--one" aria-hidden="true" />
         <div className="visual-orbit visual-orbit--two" aria-hidden="true" />
       </motion.div>
-      <div className="hero-index" aria-hidden="true">01 <span /> 07</div>
+      <div className="hero-index" aria-hidden="true">01 <span /> 08</div>
     </section>
   )
 }
